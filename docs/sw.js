@@ -4,7 +4,7 @@
 // `npm run build` replaces the token below with the version and the list of
 // built files (see vite.config.ts). The version names the cache, so a new
 // build drops the cache of the old one.
-const BUILD = {"version":"7192fe91","precache":["./assets/HexagramTexts-BKQdWj88.js","./assets/RelationsGraph3D-DRgs7t4K.js","./assets/cities-DnQnZAe9.js","./assets/index-DwPC8DRZ.css","./assets/index-DydrZ4ex.js"]};
+const BUILD = {"version":"70686c16","precache":["./assets/HexagramTexts-DxiEEv5y.js","./assets/RelationsGraph3D-5WKwwZIG.js","./assets/cities-DnQnZAe9.js","./assets/index-COE_2BNk.js","./assets/index-DwPC8DRZ.css"]};
 
 const CACHE = 'i-ging-' + BUILD.version;
 const base = new URL('./', self.location).href;

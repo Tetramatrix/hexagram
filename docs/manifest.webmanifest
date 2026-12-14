@@ -2,6 +2,7 @@
   "name": "I Ching — Book of Changes",
   "short_name": "I Ching",
   "description": "A bilingual I Ching oracle: cast hexagrams, read all 64 in four editions, keep a journal, read the Chinese clock.",
+  "lang": "en",
   "start_url": "./",
   "display": "standalone",
   "background_color": "#f7f1e3",
