@@ -1,4 +1,4 @@
-import{r as ci,j as Pn}from"./index-B1DNlzBR.js";/**
+import{r as ci,j as Pn}from"./index-DT6wrxNM.js";/**
  * @license
  * Copyright 2010-2026 Three.js Authors
  * SPDX-License-Identifier: MIT
