@@ -4,7 +4,7 @@
 // `npm run build` replaces the token below with the version and the list of
 // built files (see vite.config.ts). The version names the cache, so a new
 // build drops the cache of the old one.
-const BUILD = {"version":"70686c16","precache":["./assets/HexagramTexts-DxiEEv5y.js","./assets/RelationsGraph3D-5WKwwZIG.js","./assets/cities-DnQnZAe9.js","./assets/index-COE_2BNk.js","./assets/index-DwPC8DRZ.css"]};
+const BUILD = {"version":"b8215a92","precache":["./assets/HexagramTexts-BGRs4ygg.js","./assets/RelationsGraph3D-B9pyKTI9.js","./assets/cities-DnQnZAe9.js","./assets/index-B8ZSWTPe.js","./assets/index-DcHQzZd9.css"]};
 
 const CACHE = 'i-ging-' + BUILD.version;
 const base = new URL('./', self.location).href;
@@ -36,6 +36,15 @@ self.addEventListener('activate', (event) => {
       .then((keys) => Promise.all(keys.filter((key) => key !== CACHE).map((key) => caches.delete(key))))
       .then(() => self.clients.claim()),
   );
+});
+
+// The page asks which files its build holds, to tell whether the page it runs
+// is still part of this build. The reply goes to the port the page sent.
+self.addEventListener('message', (event) => {
+  if (event.data !== 'build') return;
+  const reply = { precache: BUILD.precache };
+  if (event.ports[0]) event.ports[0].postMessage(reply);
+  else if (event.source) event.source.postMessage(reply);
 });
 
 self.addEventListener('fetch', (event) => {
